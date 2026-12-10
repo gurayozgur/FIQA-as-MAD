@@ -2,6 +2,16 @@
 
 This repository contains the official implementation of the paper **"[When Morphs Look Better: Face Image Quality as a Training-Free Signal for Morphing Attack Detection](https://arxiv.org/pdf/2611.00074)"**, accepted at BIOSIG 2026.
 
+## Supplementary Video
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=aPEHSBOmDLk">
+    <img src="https://img.youtube.com/vi/aPEHSBOmDLk/maxresdefault.jpg"
+         alt="Supplementary Video"
+         width="800">
+  </a>
+</div>
+
 ## Overview
 
 Face image quality assessment (FIQA) estimates the utility of a face image for face recognition and is trained without morphs. We evaluate **17 FIQA methods** from all current FIQA categories as training-free single-image morphing attack detection (MAD) scores on **20 morphing attack sets** from two datasets, FRLL and FEI, including five diffusion-based attack sets.
